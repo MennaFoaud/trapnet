@@ -1,0 +1,14 @@
+Sales weekly meeting - Tuesday 15 December 2026
+Present: Laila Kamal, Ziad Halim, Farida Zaki, Hossam Rizk
+Apologies: Mariam Anwar
+
+1. Year end
+   Orders from clinics are ahead of November. Pharmacies are flat.
+   Farida will call the pharmacies that did not reorder gloves this month.
+2. Oxygen concentrators
+   Only 9 left in the warehouse. Hossam checks with Sherif before promising any delivery.
+3. 2027 price list
+   Laila sends the draft to Omar for approval by 24 December.
+   Until then use price_list_2026.xlsx only.
+
+Next meeting: Tuesday 22 December, 10:00

@@ -1,0 +1,15 @@
+; portal.nilemed.local - copy before upgrade 2026-08-23
+[app]
+name = NileMed Customer Portal
+debug = false
+
+[database]
+host = db01.nilemed.local
+port = 3306
+name = nilemed_portal
+user = portal_bkp
+password = P0rtal#Nile88
+
+[mail]
+host = mail01.nilemed.local
+from = orders@nilemed-supplies.com

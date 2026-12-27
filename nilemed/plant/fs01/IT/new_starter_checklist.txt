@@ -1,0 +1,10 @@
+New starter checklist (IT)
+Owner: Mostafa Gamal    Last change: 2026-09-13
+
+[ ] HR sends the request form at least 3 working days before the start date
+[ ] Create the account: first letter, dot, family name (example: o.hassan)
+[ ] Add the person to their department group
+[ ] Prepare the PC and join it to nilemed.local
+[ ] Test the department drive on fs01
+[ ] Give the first password in person, never by email
+[ ] Show how to open a ticket on staff.nilemed.local

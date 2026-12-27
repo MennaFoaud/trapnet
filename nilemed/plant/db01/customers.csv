@@ -1,0 +1,17 @@
+customer_id,name,type,city,account_rep,credit_limit_egp,balance_egp,created
+CUST-1021,Lotus Gate Clinic,clinic,Cairo,z.halim,50000,0,2017-01-01
+CUST-1034,Blue Felucca Pharmacy,pharmacy,Aswan,f.zaki,75000,7919,2017-02-06
+CUST-1058,Papyrus Lane Dental Centre,clinic,Giza,h.rizk,100000,15838,2018-03-11
+CUST-1072,Seventh Palm Pharmacy,pharmacy,Alexandria,z.halim,125000,23757,2018-04-16
+CUST-1093,Sandstone Family Clinic,clinic,Luxor,f.zaki,150000,31676,2019-05-21
+CUST-1110,Heron Street Pharmacy,pharmacy,Mansoura,h.rizk,50000,39595,2019-06-26
+CUST-1127,Quiet Harbour Clinic,clinic,Port Said,z.halim,75000,47514,2020-07-04
+CUST-1187,Copper Lantern Pharmacy,pharmacy,Cairo,f.zaki,100000,55433,2020-08-09
+CUST-1204,Reed Bank Physiotherapy,clinic,Tanta,h.rizk,125000,2352,2021-09-14
+CUST-1219,Two Bridges Pharmacy,pharmacy,Giza,z.halim,150000,10271,2021-10-19
+CUST-1246,Morning Ferry Clinic,clinic,Ismailia,f.zaki,50000,18190,2022-11-24
+CUST-1268,White Ibis Eye Centre,clinic,Alexandria,h.rizk,75000,26109,2022-12-02
+CUST-1290,Corner Basil Pharmacy,pharmacy,Zagazig,z.halim,100000,34028,2023-01-07
+CUST-1315,Long Canal Clinic,clinic,Suez,f.zaki,125000,41947,2023-02-12
+CUST-1342,Amber Dune Pharmacy,pharmacy,Fayoum,h.rizk,150000,49866,2024-03-17
+CUST-1361,Olive Court Paediatrics,clinic,Cairo,z.halim,50000,57785,2024-04-22

@@ -1,0 +1,6 @@
+nmops:x:Nile2026
+root:x:123456
+root:x:password
+admin:x:admin
+admin:x:admin123
+backup:x:backup

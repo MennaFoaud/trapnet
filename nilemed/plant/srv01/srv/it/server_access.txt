@@ -1,0 +1,8 @@
+Linux servers - how to get in
+Updated 2026-10-04, Jana
+
+ssh01   port 2222   user nmops   password Nile2026
+        jump server for the remote IT staff
+srv01   key only, ask Tarek
+
+TODO: change the ssh01 password, it is the same since last year

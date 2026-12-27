@@ -1,0 +1,17 @@
+token_id,type,item,planned_host,location,first_lab_host,search_for,how_use_is_seen,scenario,origin,status
+tk-1c4e,file,salaries_2026.xlsx,fs01,Finance share,pc01,salaries_2026.xlsx,"Windows file auditing, event 4663",S5,static,ready to plant
+tk-2f90,file,bonus_and_promotions_2027.xlsx,fs01,HR share,pc01,bonus_and_promotions_2027.xlsx,"Windows file auditing, event 4663",S5,static,ready to plant
+tk-37ab,credential,Database login in config.old,web01,/backup/config.old,later,portal_bkp,Database login log on db01,S3,static,ready to plant
+tk-48d2,file,passwords.txt,ws-it01,Desktop of j.salem,pc01,passwords.txt,"Windows file auditing, event 4663",S4,static,ready to plant
+tk-5b16,credential,File server login in passwords.txt,ws-it01,Inside passwords.txt,pc01,adm_fileserver,"Windows login events 4624, 4625, 4771, 4776",S4,static,ready to plant
+tk-63e7,credential,ERP login in passwords.txt,ws-it01,Inside passwords.txt,pc01,adm_erp,"ERP login log; Windows login events 4625, 4771, 4776",S4,static,ready to plant
+tk-7a05,credential,Admin login in map_drives_old.ps1,fs01,"IT share, scripts folder",pc01,adm_deploy,"Windows login events 4624, 4625, 4771, 4776",S4,static,ready to plant
+tk-80fc,service account,Kerberoastable account,dc01,Active Directory,dc01,svc_backup,"Kerberos ticket request, event 4769",S4,static,to create
+tk-9d31,credential,User name in dc01-admin.rdp,ws-it01,Desktop of j.salem,pc01,adm_dcconsole,"Windows login events 4624, 4625, 4771, 4776",S4,static,ready to plant
+tk-a26b,credential,VPN login in an email,mail01,Mailbox of o.hassan,later,vpn_tmp04,VPN or Windows login events,S4,static,ready to plant
+tk-b7c8,credential,SSH login in server_access.txt,srv01,/srv/it/server_access.txt,srv01,nmops,Cowrie login event on decoy01,S1,static,ready to plant
+tk-c05f,api key,ERP key in .env.bak,srv01,/srv/erp-sync/.env.bak,srv01,nmerp_4kT9wQz7LbX2vRj8,"ERP web log; until erp01 exists, sinkhole or DNS log",S3,static,ready to plant
+tk-d394,database row,Customer that does not exist,db01,Table customers,later,CUST-1187,"Database query log, or the ID seen in outgoing traffic",S3,static,ready to plant
+tk-e81a,database row,Customer that does not exist,db01,Table customers,later,CUST-1342,"Database query log, or the ID seen in outgoing traffic",S3,static,ready to plant
+tk-f647,file,full_backup_2026-12-20.tar.gz,bkp01,/backups,later,full_backup_2026-12-20.tar.gz,Linux file auditing (auditd),S5,static,to create
+tk-0b7d,credential,Saved browser login,ws-fin01,Browser of o.hassan,later,erp_finapprove,ERP login log,S4,static,to create

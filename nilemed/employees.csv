@@ -1,0 +1,21 @@
+employee_id,role_label,first_name,last_name,username,email,department,job_title,level,manager_username,extension,start_date,planned_pc,ad_groups
+NM-1001,FIN-MGR-01,Omar,Hassan,o.hassan,o.hassan@nilemed-supplies.com,Finance,Chief Financial Officer,manager,,2101,2014-03-02,ws-fin01,GG_Finance;GG_Finance_Managers
+NM-1002,FIN-STAFF-01,Nourhan,Fathy,n.fathy,n.fathy@nilemed-supplies.com,Finance,Senior Accountant,staff,o.hassan,2102,2017-09-10,,GG_Finance
+NM-1003,FIN-STAFF-02,Karim,Adel,k.adel,k.adel@nilemed-supplies.com,Finance,Payroll Accountant,staff,o.hassan,2103,2020-01-12,,GG_Finance
+NM-1004,FIN-STAFF-03,Dina,Shawky,d.shawky,d.shawky@nilemed-supplies.com,Finance,Accounts Payable Clerk,staff,o.hassan,2104,2023-06-04,,GG_Finance
+NM-1005,HR-MGR-01,Salma,Refaat,s.refaat,s.refaat@nilemed-supplies.com,HR,HR Manager,manager,,2105,2015-05-17,ws-hr01,GG_HR;GG_HR_Managers
+NM-1006,HR-STAFF-01,Youssef,Nabil,y.nabil,y.nabil@nilemed-supplies.com,HR,Recruitment Specialist,staff,s.refaat,2106,2021-02-14,,GG_HR
+NM-1007,HR-STAFF-02,Heba,Mansour,h.mansour,h.mansour@nilemed-supplies.com,HR,HR Officer,staff,s.refaat,2107,2022-10-02,,GG_HR
+NM-1008,IT-MGR-01,Tarek,Wassef,t.wassef,t.wassef@nilemed-supplies.com,IT,IT Manager,manager,,2108,2013-11-03,,GG_IT;GG_IT_Managers
+NM-1009,IT-STAFF-01,Jana,Salem,j.salem,j.salem@nilemed-supplies.com,IT,Systems Administrator,staff,t.wassef,2109,2018-04-15,ws-it01,GG_IT
+NM-1010,IT-STAFF-02,Mostafa,Gamal,m.gamal,m.gamal@nilemed-supplies.com,IT,IT Support Technician,staff,t.wassef,2110,2022-03-06,,GG_IT
+NM-1011,IT-STAFF-03,Rana,Ezzat,r.ezzat,r.ezzat@nilemed-supplies.com,IT,ERP Developer,staff,t.wassef,2111,2019-08-18,,GG_IT
+NM-1012,SAL-MGR-01,Laila,Kamal,l.kamal,l.kamal@nilemed-supplies.com,Sales,Sales Manager,manager,,2112,2014-07-06,ws-sal01,GG_Sales;GG_Sales_Managers
+NM-1013,SAL-STAFF-01,Ziad,Halim,z.halim,z.halim@nilemed-supplies.com,Sales,Key Account Representative,staff,l.kamal,2113,2018-01-21,ws-sal02,GG_Sales
+NM-1014,SAL-STAFF-02,Farida,Zaki,f.zaki,f.zaki@nilemed-supplies.com,Sales,Sales Representative,staff,l.kamal,2114,2021-09-05,,GG_Sales
+NM-1015,SAL-STAFF-03,Hossam,Rizk,h.rizk,h.rizk@nilemed-supplies.com,Sales,Sales Representative,staff,l.kamal,2115,2023-01-08,,GG_Sales
+NM-1016,SAL-STAFF-04,Mariam,Anwar,m.anwar,m.anwar@nilemed-supplies.com,Sales,Customer Service Agent,staff,l.kamal,2116,2024-02-11,,GG_Sales
+NM-1017,WH-MGR-01,Sherif,Lotfy,s.lotfy,s.lotfy@nilemed-supplies.com,Warehouse,Warehouse Manager,manager,,2117,2015-10-11,,GG_Warehouse;GG_Warehouse_Managers
+NM-1018,WH-STAFF-01,Amr,Wahba,a.wahba,a.wahba@nilemed-supplies.com,Warehouse,Inventory Controller,staff,s.lotfy,2118,2019-05-26,,GG_Warehouse
+NM-1019,WH-STAFF-02,Nada,Saeed,n.saeed,n.saeed@nilemed-supplies.com,Warehouse,Dispatch Coordinator,staff,s.lotfy,2119,2021-11-14,,GG_Warehouse
+NM-1020,WH-STAFF-03,Mahmoud,Eid,m.eid,m.eid@nilemed-supplies.com,Warehouse,Storekeeper,staff,s.lotfy,2120,2023-04-30,,GG_Warehouse
