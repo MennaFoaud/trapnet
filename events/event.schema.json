@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TrapNet event",
+  "description": "One recorded action, in the common format that every TrapNet service reads.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "event_id", "timestamp", "session_id", "sensor", "host", "user",
+    "src_ip", "action", "detail", "attack_technique", "tactic", "honeytoken_id", "agent_id"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0", "description": "Version of this format." },
+    "event_id": { "type": "string", "minLength": 1, "description": "Unique ID. A service skips an ID it has already handled." },
+    "timestamp": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?Z$",
+      "description": "When the action happened, in UTC. The final Z means UTC."
+    },
+    "session_id": { "type": ["string", "null"], "pattern": "^S-\\d{4,}$", "description": "The attack session. Null until the correlation service fills it in." },
+    "sensor": {
+      "enum": ["cowrie", "suricata", "zeek", "modsecurity", "sysmon", "auditd", "wazuh", "honeytoken"],
+      "description": "The tool that recorded the action. 'wazuh' means the Windows Event Log, read by the Wazuh agent."
+    },
+    "host": { "type": "string", "minLength": 1, "description": "The machine where the action happened, in lowercase." },
+    "user": { "type": ["string", "null"], "description": "The account used. Null if there is none." },
+    "src_ip": { "type": ["string", "null"], "description": "The address the action came from. Null if it was local to the host." },
+    "action": {
+      "enum": [
+        "port_scan", "network_connection", "http_request", "login_failed", "login_success",
+        "command_run", "process_start", "file_read", "db_query", "honeytoken_used"
+      ],
+      "description": "What kind of action it was."
+    },
+    "detail": { "type": "string", "description": "The exact command, file, request or query. Untrusted: an attacker may have typed it." },
+    "attack_technique": {
+      "type": "string",
+      "pattern": "^(T\\d{4}(\\.\\d{3})?|untagged)$",
+      "description": "MITRE ATT&CK technique ID, or 'untagged' if no rule matched."
+    },
+    "tactic": { "type": ["string", "null"], "description": "The attacker's goal in ATT&CK, such as Discovery. Null if untagged." },
+    "honeytoken_id": { "type": ["string", "null"], "description": "Which bait was touched. Null for most events." },
+    "agent_id": { "type": ["string", "null"], "description": "Caldera agent ID, when a Caldera agent did the action." }
+  }
+}

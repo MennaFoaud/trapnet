@@ -1,0 +1,10 @@
+# Secrets: WireGuard files, keys, local settings
+*.conf
+*.key
+*.pem
+.env
+
+# Python and Node leftovers
+__pycache__/
+.venv/
+node_modules/
