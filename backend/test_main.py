@@ -16,8 +16,6 @@ assert {event["session_id"] for event in one_session.json()} == {"S-0003"}
 
 assert client.get("/sessions/S-9999/events").status_code == 404
 
-page = client.get("/")
-assert page.status_code == 200
-assert "TrapNet events" in page.text
+assert client.get("/hosts").json()["172.16.10.10"] == "web01"
 
 print("OK: the backend works")

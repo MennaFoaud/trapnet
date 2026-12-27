@@ -1,97 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TrapNet dashboard</title>
-<style>
-  body { font: 16px/1.5 system-ui, sans-serif; margin: 0 auto; max-width: 1200px; padding: 24px; color: #1c2430; background: #fff; }
-  h1 { font-size: 24px; margin: 0 0 16px; }
-  select { font: inherit; padding: 6px 8px; margin-left: 8px; }
-  #status { margin: 16px 0; }
-  .scroll { overflow-x: auto; }
-  table { border-collapse: collapse; width: 100%; font-size: 14px; }
-  th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid #d5dbe3; vertical-align: top; }
-  th { background: #eef2f6; white-space: nowrap; }
-  td:first-child { white-space: nowrap; }
-  td:last-child { font-family: ui-monospace, Consolas, monospace; overflow-wrap: anywhere; min-width: 240px; }
-  tr.bait { background: #fff1d6; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TrapNet dashboard</title>
 </head>
 <body>
-<h1>TrapNet events</h1>
-<label>Session <select id="session"><option value="">All sessions</option></select></label>
-<p id="status" role="status">Loading events…</p>
-<div class="scroll">
-  <table>
-    <thead>
-      <tr>
-        <th scope="col">Time (UTC)</th>
-        <th scope="col">Session</th>
-        <th scope="col">Machine</th>
-        <th scope="col">User</th>
-        <th scope="col">Action</th>
-        <th scope="col">Detail</th>
-      </tr>
-    </thead>
-    <tbody id="rows"></tbody>
-  </table>
-</div>
-<script>
-const picker = document.getElementById("session");
-const status = document.getElementById("status");
-const rows = document.getElementById("rows");
-
-async function getEvents(address) {
-  const answer = await fetch(address);
-  if (!answer.ok) throw new Error("The backend answered " + answer.status);
-  return answer.json();
-}
-
-function showEvents(events) {
-  rows.replaceChildren(...events.map(event => {
-    const row = document.createElement("tr");
-    if (event.honeytoken_id) row.className = "bait";
-    const cells = [
-      event.timestamp.replace("T", " ").replace("Z", ""),
-      event.session_id ?? "–",
-      event.host,
-      event.user ?? "–",
-      event.action.replaceAll("_", " "),
-      event.detail,
-    ];
-    for (const text of cells) {
-      // textContent, never innerHTML: an attacker may have typed this text
-      row.insertCell().textContent = text;
-    }
-    return row;
-  }));
-  const baits = events.filter(event => event.honeytoken_id).length;
-  status.textContent = `${events.length} events, ${baits} with bait used`;
-}
-
-let latest = 0;
-async function load() {
-  const request = ++latest;
-  const id = picker.value;
-  try {
-    const events = await getEvents(id ? `/sessions/${encodeURIComponent(id)}/events` : "/events");
-    if (request === latest) showEvents(events);
-    return events;
-  } catch (error) {
-    if (request !== latest) return [];
-    rows.replaceChildren();
-    status.textContent = "Could not load events. Is the backend running? " + error.message;
-    return [];
-  }
-}
-
-picker.addEventListener("change", load);
-
-load().then(events => {
-  const ids = new Set(events.map(event => event.session_id).filter(Boolean));
-  for (const id of [...ids].sort()) picker.add(new Option(id));
-});
-</script>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
 </body>
 </html>
