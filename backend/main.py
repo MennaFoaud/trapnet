@@ -3,8 +3,11 @@ import json
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
+from fastapi.responses import FileResponse
 
-EVENTS_FILE = Path(__file__).parent.parent / "events" / "sample_events.json"
+PROJECT = Path(__file__).parent.parent
+EVENTS_FILE = PROJECT / "events" / "sample_events.json"
+DASHBOARD_FILE = PROJECT / "dashboard" / "index.html"
 
 app = FastAPI(title="TrapNet backend")
 
@@ -12,6 +15,11 @@ app = FastAPI(title="TrapNet backend")
 def load_events():
     # shortcut: reads a sample file each time, replace with OpenSearch when the lab sends real events
     return json.loads(EVENTS_FILE.read_text(encoding="utf-8"))
+
+
+@app.get("/", include_in_schema=False)
+def dashboard():
+    return FileResponse(DASHBOARD_FILE)
 
 
 @app.get("/events")
