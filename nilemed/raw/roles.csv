@@ -1,0 +1,21 @@
+full_name,username,email,department,role,groups,can_access
+Omar Hassan,o.hassan,o.hassan@nilemed.example,Finance,Manager,Finance;Finance-Managers,finance_share
+Nourhan Fathy,n.fathy,n.fathy@nilemed.example,Finance,Staff,Finance,finance_share
+Karim Adel,k.adel,k.adel@nilemed.example,Finance,Staff,Finance,finance_share
+Dina Shawky,d.shawky,d.shawky@nilemed.example,Finance,Staff,Finance,finance_share
+Salma Refaat,s.refaat,s.refaat@nilemed.example,HR,Manager,HR;HR-Managers,hr_share
+Youssef Nabil,y.nabil,y.nabil@nilemed.example,HR,Staff,HR,hr_share
+Heba Mansour,h.mansour,h.mansour@nilemed.example,HR,Staff,HR,hr_share
+Tarek Wassef,t.wassef,t.wassef@nilemed.example,IT,Manager,IT;IT-Managers,it_share
+Jana Salem,j.salem,j.salem@nilemed.example,IT,Staff,IT,it_share
+Mostafa Gamal,m.gamal,m.gamal@nilemed.example,IT,Staff,IT,it_share
+Rana Ezzat,r.ezzat,r.ezzat@nilemed.example,IT,Staff,IT,it_share
+Laila Kamal,l.kamal,l.kamal@nilemed.example,Sales,Manager,Sales;Sales-Managers,sales_share
+Ziad Halim,z.halim,z.halim@nilemed.example,Sales,Staff,Sales;Domain Admins,sales_share
+Farida Zaki,f.zaki,f.zaki@nilemed.example,Sales,Staff,Sales,sales_share
+Hossam Rizk,h.rizk,h.rizk@nilemed.example,Sales,Staff,Sales,sales_share
+Mariam Anwar,m.anwar,m.anwar@nilemed.example,Sales,Staff,Sales,sales_share
+Sherif Lotfy,s.lotfy,s.lotfy@nilemed.example,Warehouse,Manager,Warehouse;Warehouse-Managers,warehouse_share
+Amr Wahba,a.wahba,a.wahba@nilemed.example,Warehouse,Staff,Warehouse,warehouse_share
+Nada Saeed,n.saeed,n.saeed@nilemed.example,Warehouse,Staff,Warehouse,warehouse_share
+Mahmoud Eid,m.eid,m.eid@nilemed.example,Warehouse,Staff,Warehouse,warehouse_share

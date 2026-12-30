@@ -1,0 +1,14 @@
+domain: nilemed.local
+zones:
+  - {name: users, subnet: 10.5.10.0/24}
+  - {name: servers, subnet: 10.5.20.0/24}
+  - {name: dmz, subnet: 10.5.30.0/24}
+  - {name: backup, subnet: 10.5.40.0/24}
+machines:
+  - {name: NM-DC01, type: domain_controller, os: windows_server_2022, zone: users, ip: 10.5.10.11}
+  - {name: NM-PC-FIN01, type: workstation, os: windows_11, zone: users, ip: 10.5.10.21, assigned_user: o.hassan}
+  - {name: NM-PC-SAL01, type: workstation, os: windows_11, zone: users, ip: 10.5.10.22, assigned_user: z.halim}
+  - {name: NM-FS01, type: file_server, os: debian_12, zone: servers, ip: 10.5.20.11, depends_on: [NM-DC01]}
+  - {name: NM-DB01, type: database_server, os: debian_12, zone: servers, ip: 10.5.20.12}
+  - {name: NM-WEB01, type: web_server, os: debian_13, zone: dmz, ip: 10.5.30.11, depends_on: [NM-DB01]}
+  - {name: NM-BKP01, type: backup_server, os: debian_12, zone: backup, ip: 10.5.40.11, admin_password: Nile-Backup-26}

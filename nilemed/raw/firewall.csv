@@ -1,0 +1,6 @@
+rule_id,source,destination,port,protocol,action,comment
+1,users,servers,445,tcp,allow,Staff file shares
+2,dmz,servers,3306,tcp,allow,Website to database
+3,internet,dmz,443,tcp,allow,Public website
+4,198.51.100.25,NM-FS01,22,tcp,allow,NileMed supplier support - ask Omar
+5,any,any,any,any,deny,Block everything else

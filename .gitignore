@@ -8,3 +8,7 @@
 __pycache__/
 .venv/
 node_modules/
+
+# Client's private mapping and generated files
+private/
+out/
