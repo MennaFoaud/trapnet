@@ -1,0 +1,3 @@
+machines: [SERVER-01, SERVER-02, SERVER-04]
+attack_start: SERVER-04
+target: SERVER-02
