@@ -1,0 +1,6 @@
+rule_id,source,destination,port,protocol,action,comment
+1,users,servers,445,tcp,allow,
+2,dmz,servers,3306,tcp,allow,
+3,internet,dmz,443,tcp,allow,
+4,203.0.113.1,SERVER-02,22,tcp,allow,
+5,any,any,any,any,deny,
