@@ -1,0 +1,21 @@
+full_name,username,email,department,job_title,groups,can_access
+USER-001,FIN-MGR-01,user001@example.invalid,Finance,Manager,Finance;Finance-Managers,finance_share
+USER-002,FIN-STF-01,user002@example.invalid,Finance,Staff,Finance,finance_share
+USER-003,FIN-STF-02,user003@example.invalid,Finance,Staff,Finance,finance_share
+USER-004,FIN-STF-03,user004@example.invalid,Finance,Staff,Finance,finance_share
+USER-005,HR-MGR-01,user005@example.invalid,HR,Manager,HR;HR-Managers,hr_share
+USER-006,HR-STF-01,user006@example.invalid,HR,Staff,HR,hr_share
+USER-007,HR-STF-02,user007@example.invalid,HR,Staff,HR,hr_share
+USER-008,IT-MGR-01,user008@example.invalid,IT,Manager,IT;IT-Managers,it_share
+USER-009,IT-STF-01,user009@example.invalid,IT,Staff,IT,it_share
+USER-010,IT-STF-02,user010@example.invalid,IT,Staff,IT,it_share
+USER-011,IT-STF-03,user011@example.invalid,IT,Staff,IT,it_share
+USER-012,SAL-MGR-01,user012@example.invalid,Sales,Manager,Sales;Sales-Managers,sales_share
+USER-013,SAL-STF-01,user013@example.invalid,Sales,Staff,Sales;Domain Admins,sales_share
+USER-014,SAL-STF-02,user014@example.invalid,Sales,Staff,Sales,sales_share
+USER-015,SAL-STF-03,user015@example.invalid,Sales,Staff,Sales,sales_share
+USER-016,SAL-STF-04,user016@example.invalid,Sales,Staff,Sales,sales_share
+USER-017,WAR-MGR-01,user017@example.invalid,Warehouse,Manager,Warehouse;Warehouse-Managers,warehouse_share
+USER-018,WAR-STF-01,user018@example.invalid,Warehouse,Staff,Warehouse,warehouse_share
+USER-019,WAR-STF-02,user019@example.invalid,Warehouse,Staff,Warehouse,warehouse_share
+USER-020,WAR-STF-03,user020@example.invalid,Warehouse,Staff,Warehouse,warehouse_share

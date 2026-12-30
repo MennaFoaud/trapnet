@@ -1,0 +1,14 @@
+domain: company.local
+zones:
+  - {name: users, subnet: 10.10.10.0/24}
+  - {name: servers, subnet: 10.10.20.0/24}
+  - {name: dmz, subnet: 10.10.30.0/24}
+  - {name: backup, subnet: 10.10.40.0/24}
+machines:
+  - {name: SERVER-01, type: domain_controller, os: windows_server_2022, zone: users, ip: 10.10.10.11}
+  - {name: PC-01, type: workstation, os: windows_11, zone: users, ip: 10.10.10.21, assigned_user: FIN-MGR-01}
+  - {name: PC-02, type: workstation, os: windows_11, zone: users, ip: 10.10.10.22, assigned_user: SAL-STF-01}
+  - {name: SERVER-02, type: file_server, os: debian_12, zone: servers, ip: 10.10.20.11, depends_on: [SERVER-01]}
+  - {name: SERVER-03, type: database_server, os: debian_12, zone: servers, ip: 10.10.20.12}
+  - {name: SERVER-04, type: web_server, os: debian_13, zone: dmz, ip: 10.10.30.11, depends_on: [SERVER-03]}
+  - {name: SERVER-05, type: backup_server, os: debian_12, zone: backup, ip: 10.10.40.11, admin_password: Nile-Backup-26}

@@ -1,0 +1,15 @@
+folder,file,line_or_field,rule
+F1,firewall.csv,file,F1
+F2,network.yaml,file,F2
+F3,network.yaml,file,F3
+F4,roles.csv,1,F4
+F5,firewall.csv,2,F5
+P1,roles.csv,2,P1
+P2,roles.csv,3,P2
+P3,firewall.csv,5,P3
+P4,network.yaml,machine 7 admin_password,P4
+P5,network.yaml,domain,P5
+C1,firewall.csv,5,C1
+C2,network.yaml,machine 5 ip,C2
+C3,network.yaml,machine 2 assigned_user,C3
+C4,firewall.csv,3,C4
