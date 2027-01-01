@@ -1,0 +1,152 @@
+{
+  "_index": ".ds-wazuh-findings-v5-system-activity-000001",
+  "_id": "7SnHDeF7ikXU18gQVIXfuQ",
+  "_score": null,
+  "_source": {
+    "process": {
+      "name": "sshd",
+      "pid": 6112
+    },
+    "@timestamp": "2026-12-28T19:22:04.807411214Z",
+    "related": {
+      "hosts": [
+        "SRV01"
+      ],
+      "ip": [
+        "192.0.2.254"
+      ],
+      "user": [
+        "fakeuser"
+      ]
+    },
+    "host": {
+      "hostname": "SRV01"
+    },
+    "wazuh": {
+      "cluster": {
+        "node": "node01",
+        "name": "wazuh"
+      },
+      "protocol": {
+        "location": "journald",
+        "queue": 49
+      },
+      "agent": {
+        "host": {
+          "hostname": "SRV01",
+          "os": {
+            "name": "Debian GNU/Linux",
+            "type": "linux",
+            "version": "12 (bookworm)",
+            "platform": "debian"
+          },
+          "architecture": "x86_64"
+        },
+        "name": "srv01",
+        "groups": [
+          "default"
+        ],
+        "id": "001",
+        "version": "v5.0.0"
+      },
+      "integration": {
+        "name": "system-auth",
+        "decoders": [
+          "decoder/core-wazuh-message/0",
+          "decoder/syslog/0",
+          "decoder/system-auth/0"
+        ],
+        "category": "system-activity"
+      },
+      "rule": {
+        "level": "low",
+        "compliance": {
+          "hipaa": [
+            "164.308(a)(5)(ii)(C)"
+          ],
+          "pci_dss": [
+            "10.2.1.4"
+          ],
+          "nis2": [
+            "IR-3.2"
+          ],
+          "gdpr": [
+            "Article 32",
+            "Article 33",
+            "Article 5"
+          ]
+        },
+        "mitre": {
+          "technique": {
+            "name": [
+              "Brute Force"
+            ],
+            "id": [
+              "T1110"
+            ]
+          },
+          "tactic": {
+            "name": [
+              "Credential Access"
+            ],
+            "id": [
+              "TA0006"
+            ]
+          }
+        },
+        "id": "1e487526-76e8-52c4-8741-0119d86dfda1",
+        "title": "Failed authentication attempt - fakeuser",
+        "tags": [
+          "low",
+          "normalized-authentication",
+          "attack.credential-access",
+          "attack.t1110"
+        ],
+        "status": "stable"
+      },
+      "event": {
+        "id": "355e6870-c9db-4a57-8e81-a1eb18300718"
+      },
+      "space": {
+        "name": "standard"
+      }
+    },
+    "source": {
+      "address": "192.0.2.254",
+      "port": 57682,
+      "ip": "192.0.2.254"
+    },
+    "event": {
+      "reason": "Failed password",
+      "original": "Dec 28 19:21:54 SRV01 sshd[6112]: Failed password for invalid user fakeuser from 192.0.2.254 port 57682 ssh2",
+      "kind": "event",
+      "start": "2026-12-28T19:21:54.000Z",
+      "action": "authentication-failure",
+      "index": ".ds-wazuh-events-v5-system-activity-000001",
+      "category": [
+        "authentication"
+      ],
+      "type": [
+        "info"
+      ],
+      "dataset": "system-auth",
+      "doc_id": "GPWBPOjOlRD98xgppjIUNEw63is",
+      "outcome": "failure"
+    },
+    "message": "Failed password for invalid user fakeuser from 192.0.2.254 port 57682 ssh2",
+    "user": {
+      "name": "fakeuser"
+    }
+  },
+  "fields": {
+    "@timestamp": [
+      "2026-12-28T19:22:04.807411214Z"
+    ],
+    "event.start": [
+      "2026-12-28T19:21:54.000Z"
+    ]
+  },
+  "sort": [
+    1798485724807411200
+  ]
+}

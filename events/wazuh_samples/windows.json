@@ -1,0 +1,179 @@
+{
+  "_index": ".ds-wazuh-findings-v5-system-activity-000001",
+  "_id": "A4HP8WUBKYu9k1yNlCgc9Q",
+  "_score": null,
+  "_source": {
+    "process": {
+      "name": "svchost.exe",
+      "pid": 4540,
+      "executable": "C:\\Windows\\System32\\svchost.exe"
+    },
+    "@timestamp": "2026-12-30T22:12:06.726658169Z",
+    "related": {
+      "ip": [
+        "::1"
+      ],
+      "user": [
+        "fakeuser"
+      ]
+    },
+    "log": {
+      "level": "information"
+    },
+    "host": {
+      "name": "DC01.nilemed.local"
+    },
+    "wazuh": {
+      "cluster": {
+        "node": "node01",
+        "name": "wazuh"
+      },
+      "protocol": {
+        "location": "EventChannel",
+        "queue": 102
+      },
+      "agent": {
+        "host": {
+          "hostname": "DC01",
+          "os": {
+            "name": "Microsoft Windows Server 2022 Standard Evaluation",
+            "type": "windows",
+            "version": "10.0.20348.587",
+            "platform": "windows"
+          },
+          "architecture": "x86_64"
+        },
+        "name": "DC01",
+        "groups": [
+          "default"
+        ],
+        "id": "003",
+        "version": "v5.0.0"
+      },
+      "integration": {
+        "name": "windows",
+        "decoders": [
+          "decoder/core-wazuh-message/0",
+          "decoder/windows-event/0",
+          "decoder/windows-security/0"
+        ],
+        "category": "system-activity"
+      },
+      "rule": {
+        "level": "low",
+        "compliance": {
+          "hipaa": [
+            "164.308(a)(5)(ii)(C)"
+          ],
+          "pci_dss": [
+            "10.2.1.4"
+          ],
+          "nis2": [
+            "IR-3.2"
+          ],
+          "gdpr": [
+            "Article 32",
+            "Article 33",
+            "Article 5"
+          ]
+        },
+        "mitre": {
+          "technique": {
+            "name": [
+              "Brute Force",
+              "Valid Accounts"
+            ],
+            "id": [
+              "T1110",
+              "T1078"
+            ]
+          },
+          "tactic": {
+            "name": [
+              "Initial Access",
+              "Persistence",
+              "Privilege Escalation",
+              "Stealth",
+              "Credential Access"
+            ],
+            "id": [
+              "TA0001",
+              "TA0003",
+              "TA0004",
+              "TA0005",
+              "TA0006"
+            ]
+          }
+        },
+        "id": "3d0ef19c-dec0-5aea-a5e0-3bd6b30f1d4b",
+        "title": "Logon failed - fakeuser",
+        "tags": [
+          "low",
+          "windows-security",
+          "attack.initial-access",
+          "attack.persistence",
+          "attack.privilege-escalation",
+          "attack.stealth",
+          "attack.credential-access",
+          "attack.t1110",
+          "attack.t1078"
+        ],
+        "status": "experimental"
+      },
+      "event": {
+        "id": "6daeb0ae-80c3-449a-be05-366a7cabb8f0"
+      },
+      "space": {
+        "name": "standard"
+      }
+    },
+    "source": {
+      "port": 0,
+      "ip": "::1",
+      "domain": "DC01"
+    },
+    "event": {
+      "reason": "User logon with misspelled or bad user account Status=0xc000006d SubjectLogonId=0x39ef2",
+      "original": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='Microsoft-Windows-Security-Auditing' Guid='{54849625-5478-4994-a5ba-3e3b0328c30d}'/><EventID>4625</EventID><Version>0</Version><Level>0</Level><Task>12544</Task><Opcode>0</Opcode><Keywords>0x8010000000000000</Keywords><TimeCreated SystemTime='2026-12-30T22:12:02.0236349Z'/><EventRecordID>10862</EventRecordID><Correlation ActivityID='{21e852e6-98a5-0001-6853-e821a598dd01}'/><Execution ProcessID='608' ThreadID='2432'/><Channel>Security</Channel><Computer>DC01.nilemed.local</Computer><Security/></System><EventData><Data Name='SubjectUserSid'>S-1-5-21-106204599-1321248756-904337101-1105</Data><Data Name='SubjectUserName'>domainadmin</Data><Data Name='SubjectDomainName'>nilemed</Data><Data Name='SubjectLogonId'>0x39ef2</Data><Data Name='TargetUserSid'>S-1-0-0</Data><Data Name='TargetUserName'>fakeuser</Data><Data Name='TargetDomainName'>NILEMED</Data><Data Name='Status'>0xc000006d</Data><Data Name='FailureReason'>%%2313</Data><Data Name='SubStatus'>0xc0000064</Data><Data Name='LogonType'>2</Data><Data Name='LogonProcessName'>seclogo</Data><Data Name='AuthenticationPackageName'>Negotiate</Data><Data Name='WorkstationName'>DC01</Data><Data Name='TransmittedServices'>-</Data><Data Name='LmPackageName'>-</Data><Data Name='KeyLength'>0</Data><Data Name='ProcessId'>0x11bc</Data><Data Name='ProcessName'>C:\\Windows\\System32\\svchost.exe</Data><Data Name='IpAddress'>::1</Data><Data Name='IpPort'>0</Data></EventData></Event>",
+      "code": "4625",
+      "kind": "event",
+      "start": "2026-12-30T22:12:02.0236349Z",
+      "action": "authentication-failure",
+      "index": ".ds-wazuh-events-v5-system-activity-000001",
+      "type": [
+        "start"
+      ],
+      "category": [
+        "authentication"
+      ],
+      "dataset": "security",
+      "doc_id": "GPYnrV00tF_lqzJhouKlf_jw0aM",
+      "outcome": "failure"
+    },
+    "message": "An account failed to log on",
+    "error": {
+      "code": "0xc0000064"
+    },
+    "user": {
+      "domain": "nilemed",
+      "name": "domainadmin",
+      "id": "S-1-5-21-106204599-1321248756-904337101-1105",
+      "target": {
+        "domain": "NILEMED",
+        "name": "fakeuser",
+        "id": "S-1-0-0"
+      }
+    }
+  },
+  "fields": {
+    "@timestamp": [
+      "2026-12-30T22:12:06.726658169Z"
+    ],
+    "event.start": [
+      "2026-12-30T22:12:02.023Z"
+    ]
+  },
+  "sort": [
+    1798668726726658000
+  ]
+}
